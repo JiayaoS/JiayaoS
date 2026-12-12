@@ -4,7 +4,7 @@ from collections import Counter
 from pathlib import Path
 from urllib.request import urlopen
 
-url = f"https://api.github.com/search/issues?q=author:JiayaoS+type:pr+created:%3E2023-01-01&per_page=1000"
+url = f"https://api.github.com/search/issues?q=author:JiayaoS+type:pr+created:%3E2023-01-01+-repo:Loxonl/vPaste-desktop&per_page=1000"
 excluded_owners = {"Loxonl", "JiayaoS"}
 
 with urlopen(url) as response:
